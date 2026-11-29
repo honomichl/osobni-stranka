@@ -1,6 +1,7 @@
 # Osobní stránka Filipa Honomichla
 
 Osobní stránka s přehledem mých projektů, dovedností a kontaktem.
+[Zveřejněná osobní stránka](https://honomichl.github.io/osobni-stranka/)
 
 ## Media rules
 
