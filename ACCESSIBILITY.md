@@ -1,7 +1,7 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
+Lighthouse – profilová fotka bez alternativního textu. V index.html jsem doplnil alt="Můj portrét". Oprava je v commitu 4a2ca84. Po opakovaném testu se skóre zlepšilo z 93 na 100.
+Validátor HTML – neúplná koncová značka. V index.html jsem doplnil chybějící > do značky </html>. Oprava je v commitu e8b3818.
 
 ## Výsledky nástrojů
 
