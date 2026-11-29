@@ -65,6 +65,34 @@ a {
   color: var(--odkaz);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  animation: posun-karty 250ms ease-out;
+}
+
+@keyframes posun-karty {
+  from {
+    transform: translateY(0.5rem);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+a {
+  text-underline-offset: 0.15em;
+  transition: text-underline-offset 150ms ease;
+}
+
+a:hover,
+a:focus-visible {
+  text-underline-offset: 0.3em;
+}
+
 @media (min-width: 40em) {
   nav ul {
     flex-direction: row;
@@ -128,6 +156,19 @@ a {
 
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
