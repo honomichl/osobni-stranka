@@ -1,3 +1,11 @@
+:root {
+  color-scheme: light;
+  --pozadi: #f4f6fa;
+  --karta: #ffffff;
+  --text: #1c2430;
+  --odkaz: #154b9c;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -9,6 +17,8 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   overflow-wrap: anywhere;
+  background-color: var(--pozadi);
+  color: var(--text);
 }
 
 img {
@@ -44,10 +54,15 @@ nav a {
 }
 
 .card {
+  background-color: var(--karta);
   min-width: 0;
   padding: 1rem;
   border: 1px solid currentColor;
   border-radius: 0.5rem;
+}
+
+a {
+  color: var(--odkaz);
 }
 
 @media (min-width: 40em) {
@@ -71,7 +86,11 @@ nav a {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --pozadi: #111827;
+    --karta: #1f2937;
+    --text: #f3f4f6;
+    --odkaz: #9dccff;
   }
 }
 
