@@ -95,7 +95,35 @@ a {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --pozadi: #ffffff;
+    --karta: #ffffff;
+    --text: #000000;
+    --odkaz: #003366;
+  }
+
+  body,
+  .card {
+    background-image: none;
+  }
+
+  .card {
+    border-width: 2px;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.12em;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --pozadi: #000000;
+    --karta: #000000;
+    --text: #ffffff;
+    --odkaz: #ffdf6b;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
