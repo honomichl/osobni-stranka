@@ -54,7 +54,8 @@ nav a {
 }
 
 .card {
-  background-color: var(--karta);
+  background-color: color-mix(in srgb, var(--karta) 90%, transparent);
+  backdrop-filter: blur(4px);  
   min-width: 0;
   padding: 1rem;
   border: 1px solid currentColor;
@@ -137,6 +138,8 @@ a:focus-visible {
 
   .card {
     border-width: 2px;
+    background-color: var(--karta);
+    backdrop-filter: none;
   }
 
   a {
@@ -155,9 +158,6 @@ a:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
-}
-@media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
@@ -172,7 +172,10 @@ a:focus-visible {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--karta);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
